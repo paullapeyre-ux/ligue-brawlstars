@@ -1,0 +1,4 @@
+{
+  "note": "Dates (AAAA-MM-JJ) qui ouvrent chaque round. Un round va d une date à la suivante exclue ; le dernier est en cours. Round 1 : du 15/12 à la fin du week-end du 29/12 au 03/01.",
+  "meetups": ["2026-12-15", "2027-01-04"]
+}
